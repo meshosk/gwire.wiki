@@ -2,7 +2,7 @@
 
 So you want to create own part? Using GWire is really simple... but not for the first time. 
 
-First step is to toggle editor view to _Part editor_, clicking on icon in toolbar. <img src="images/editor-icon.png" alt="The part editor icon" style="height: 1em;" />
+First step is to toggle editor view to _Part editor_, clicking on icon in toolbar. <img src="images/editor-icon.png" alt="The part editor icon" height="20" />
 
 # Part's parts
 
