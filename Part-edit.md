@@ -2,24 +2,44 @@
 
 So you want to create own part? Using GWire is really simple... but not for the first time. 
 
-First step is to toggle editor view to _Part editor_, clicking on icon in toolbar. <img src="images/editor-icon.png" alt="The part editor icon" style="height: 1em;" />
+First step is to toggle editor view to _Part editor_, clicking on icon in toolbar.
+
 
 # Part's parts
 
-- **Basic information** describes the part and controls how it appears in the diagram. Set its title and description, define its width and height in pixels, and choose existing tags to help users find it. You can upload an SVG background to represent the component and adjust its position and rotation. If the part needs a value that users can change, such as a resistor's resistance or a capacitor's capacitance, enable **Editable value**, enter an example value, and drag the value label to the desired position in the preview.
+Before we dive into detail, you have to know some basic parts of the part. In sort, here they are:
 
-- **Connection points** represent the terminals where wires can connect to the part. Add a point for each terminal, give it a recognizable name, and position it over the matching terminal in the background image. For example, a pickup might have points named Hot and Ground, while a switch might have numbered terminals. You can set each point's X and Y coordinates or drag it in the preview. These same points are used when defining the part's internal connections.
+- **Basic information** defines the part's title, description, dimensions, tags, and SVG background. You can also enable an editable value, such as resistance or capacitance, and position its label in the preview.
 
-- **State groups** organize sets of states that can be switched independently. Each group has its own name and active state. Use one group when the part has a single switching function, such as a selector switch with several positions. Use separate groups for independent functions within the same part, such as the pickup selector and the push/pull switch in a combined component. Connections from the active states of all groups are shown together in the preview.
+- **Connection points** represent the terminals where wires attach to the part. Give each point a name and position it using X and Y coordinates or by dragging it in the preview.
 
-- **States** describe the possible settings within a state group. For example, an on/off switch can have states named On and Off, while a three-position selector can have states named Bridge, Both, and Neck. Each state defines its own internal connections through connection groups. Add and name the states you need, or use **Create copy** to start from an existing state and adjust its connections. A state with no connection groups defines no internal connections of its own.
+- **State groups** organize sets of states that can be switched independently, with one active state per group. This means that if a part have multiple independed circuits inside, each of them can be defined individually.
 
-- **Point groups**, called **Connection groups** in the editor, define which connection points are internally connected in a particular state. All points in one connection group are connected to one another. For example, a group containing Common and Output connects those two terminals; adding a third point connects it to both. Create separate groups for separate sets of connected terminals. Select a point in the preview or the Points tab, then use **Selected point to group** to add it to or remove it from the current group. You can also remove individual points using the close button beside their names.
+- **States** represent the possible settings within a state group, such as On and Off or Bridge, Both, and Neck. Each state defines its internal connections through connection groups.
+
+- **Point groups**, called **Connection groups** in the editor, define sets of terminals that are internally connected in a particular state. All points in a group are connected to one another; use separate groups for separate sets of connected terminals.
 
 
-## asdasdas
+## Basic information
 
-## asdasdasaq
+Is basic information and setting for part (content of the __part__ tab). Here are all options in detail:
+
+- **Title**: Sets the part's name.
+- **Description**: Describes the part and its purpose.
+- **Editable value**: Lets users change a value, such as resistance or capacitance, in the diagram.
+- **Example value**: Sets the sample text shown when Editable value is enabled.
+- **Width (px)**: Sets the part's width in pixels.
+- **Height (px)**: Sets the part's height in pixels.
+- **Tags**: Adds existing tags to help users find the part. Use the close button to remove a tag.
+- **Upload SVG**: Adds or replaces the part's background image with an SVG file.
+- **Remove SVG**: Removes the current background image.
+- **SVG X**: Sets the background's horizontal position when an SVG is loaded.
+- **SVG Y**: Sets the background's vertical position when an SVG is loaded.
+- **SVG rotation (degrees)**: Sets the background's rotation when an SVG is loaded.
+
+
+![alt text](images/part-ibasic-information.png)
+## Connection points
 
 
 ## asdasdasqq
