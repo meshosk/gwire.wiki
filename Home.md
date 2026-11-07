@@ -3,7 +3,7 @@
 
 
 <p align="center" width="100%">
-    <img width="33%" src="images/simpsons-homer.png"> 
+    ![hello](images/simpsons-homer.gif)
 </p>
 
 
