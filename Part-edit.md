@@ -52,7 +52,7 @@ This tab adds points (clicking on _Add connection point_ button) used to connect
 
 You can also drag a point or its label in the preview to change its position.
 
-![SVG scaling](images/part-add-points.gif)
+![Adding points](images/part-add-points.gif)
 
 ## States tab
 
@@ -63,6 +63,8 @@ Add connection points before opening this tab. States define how those points co
   1. __State group__ - Defines independent states, that can switch connections internally. Each group creates it own menu in part context menu. Part where is potentiometer and push-pull mechanism will contains two states group, one for pot and other for switch. With this you can switch state for pot and switch in scheme edit independently.
   2. __State__ - one state of state group. State can define multiple independent connected points in connection group. 5 way switch contains 5 states, each one for each switch position. Each state will contain two connection groups each one for each switch side.
   3. __Connection group__ - defines one group with interconnected points.
+
+![States](images/part-states.gif)
 
 ### State groups
 
