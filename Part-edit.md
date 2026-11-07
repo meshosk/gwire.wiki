@@ -11,13 +11,9 @@ Before we dive into detail, you have to know some basic parts of the part. In so
 
 - **Basic information** defines the part's title, description, dimensions, tags, and SVG background. You can also enable an editable value, such as resistance or capacitance, and position its label in the preview.
 
-- **Connection points** represent the terminals where wires attach to the part. Give each point a name and position it using X and Y coordinates or by dragging it in the preview.
+- **Connection points** represent the terminals where wires attach to the part. Give each point a name and position it using X and Y coordinates or by dragging it in the preview.ach of them can be defined individually.
 
-- **State groups** organize sets of states that can be switched independently, with one active state per group. This means that if a part have multiple independed circuits inside, each of them can be defined individually.
-
-- **States** represent the possible settings within a state group, such as On and Off or Bridge, Both, and Neck. Each state defines its internal connections through connection groups.
-
-- **Point groups**, called **Connection groups** in the editor, define sets of terminals that are internally connected in a particular state. All points in a group are connected to one another; use separate groups for separate sets of connected terminals.
+- **States** represents internal connections between part connection points.
 
 
 ## Part tab - Basic information
@@ -37,6 +33,13 @@ Is basic information and setting for part (content of the __part__ tab). Here ar
 - **SVG Y**: Sets the background's vertical position when an SVG is loaded.
 - **SVG rotation (degrees)**: Sets the background's rotation when an SVG is loaded.
 
+### Adding part SVG 
+As for part graphic, only SVG images are allowed. This forces to use vectors, so image is sharp in any size. As you add SVG into part, the svg will show up in preview part, where you can change its size and position.
+
+![SVG scaling](images/part-svg-edit-preview.gif)
+
+> SVG and points are positioned in internal space where point [0,0] is the left top corner of the part preview. If you are adding new part, thing of size of existing parts.
+
 ## Points tab
 
 This tab adds points (clicking on _Add connection point_ button) used to connect cables between various parts. Details of points are:
@@ -48,6 +51,8 @@ This tab adds points (clicking on _Add connection point_ button) used to connect
 - **Delete selected Point**: Removes the selected connection point.
 
 You can also drag a point or its label in the preview to change its position.
+
+![SVG scaling](images/part-add-points.gif)
 
 ## States tab
 
