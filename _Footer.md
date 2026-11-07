@@ -1,3 +1,3 @@
 <p align="center" width="100%">
-[Back to Top of page](#)
+<a href="#">Back to Top of page</a>
 </p>
