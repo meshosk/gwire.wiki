@@ -1,29 +1,29 @@
-# How to create part
+# How to create a part
 
-So you want to create own part? Using GWire is really simple... but not for the first time. 
+Want to create your own part? Creating a part in Gwire is straightforward once you understand the basics.
 
-First step is to toggle editor view to _Part editor_, clicking on icon in toolbar.
+First, switch to the **Part editor** by clicking its icon in the toolbar.
 
 
-# Part's parts
+# Part structure
 
-Before we dive into detail, you have to know some basic parts of the part. In sort, here they are:
+Before you begin, get familiar with the three main elements of a part:
 
 - **Basic information** defines the part's title, description, dimensions, tags, and SVG background. You can also enable an editable value, such as resistance or capacitance, and position its label in the preview.
 
-- **Connection points** represent the terminals where wires attach to the part. Give each point a name and position it using X and Y coordinates or by dragging it in the preview.ach of them can be defined individually.
+- **Connection points** represent the terminals where wires attach to the part. Give each point a name and position it using X and Y coordinates or by dragging it in the preview.
 
-- **States** represents internal connections between part connection points.
+- **States** define the internal connections between a part's connection points.
 
 
 ## Part tab - Basic information
 
-Is basic information and setting for part (content of the __part__ tab). Here are all options in detail:
+The **Part** tab contains the part's basic information and settings:
 
 - **Title**: Sets the part's name.
 - **Description**: Describes the part and its purpose.
-- **Editable value**: Lets users change a value, such as resistance or capacitance, in the diagram.
-- **Example value**: Sets the sample text shown when Editable value is enabled.
+- **Editable value**: Lets users change a value, such as resistance or capacitance, in the wiring diagram.
+- **Example value**: Sets the sample text shown when **Editable value** is enabled.
 - **Width (px)**: Sets the part's width in pixels.
 - **Height (px)**: Sets the part's height in pixels.
 - **Tags**: Adds existing tags to help users find the part. Use the close button to remove a tag.
@@ -33,16 +33,17 @@ Is basic information and setting for part (content of the __part__ tab). Here ar
 - **SVG Y**: Sets the background's vertical position when an SVG is loaded.
 - **SVG rotation (degrees)**: Sets the background's rotation when an SVG is loaded.
 
-### Adding part SVG 
-As for part graphic, only SVG images are allowed. This forces to use vectors, so image is sharp in any size. As you add SVG into part, the svg will show up in preview part, where you can change its size and position.
+### Adding an SVG background
+
+Part graphics must be SVG images. Vector graphics stay sharp at any size. After you upload an SVG, it appears in the preview, where you can adjust its size and position.
 
 ![SVG scaling](images/part-svg-edit-preview.gif)
 
-> SVG and points are positioned in internal space where point [0,0] is the left top corner of the part preview. If you are adding new part, thing of size of existing parts.
+> The SVG background and connection points are positioned using local coordinates, with [0, 0] at the top-left corner of the part preview. When creating a new part, use existing parts as a reference for its size.
 
 ## Points tab
 
-This tab adds points (clicking on _Add connection point_ button) used to connect cables between various parts. Details of points are:
+Use this tab to add connection points for wiring parts together. Click **Add connection point** to create a point. The available controls are:
 
 - **Points**: Selects the point you want to edit.
 - **Point name**: Sets the selected point's label, such as Hot or Ground.
@@ -56,13 +57,11 @@ You can also drag a point or its label in the preview to change its position.
 
 ## States tab
 
-This is where internal connection between part points are created. It is multi-step process that can be lengthy.
+Use this tab to define internal connections between the part's connection points. The part must have at least one connection point before you can add states. The configuration has three levels:
 
-Add connection points before opening this tab. States define how those points connect inside the part. Part has to have at last one point to be allowed to add states. It consist of this parts:
-
-  1. __State group__ - Defines independent states, that can switch connections internally. Each group creates it own menu in part context menu. Part where is potentiometer and push-pull mechanism will contains two states group, one for pot and other for switch. With this you can switch state for pot and switch in scheme edit independently.
-  2. __State__ - one state of state group. State can define multiple independent connected points in connection group. 5 way switch contains 5 states, each one for each switch position. Each state will contain two connection groups each one for each switch side.
-  3. __Connection group__ - defines one group with interconnected points.
+1. **State group** — An independent switching function with its own entry in the part's context menu. For example, a push-pull potentiometer can have separate state groups for the potentiometer and the push-pull switch, allowing you to change their states independently in the wiring diagram editor.
+2. **State** — One setting within a state group. A five-way switch has five states, one for each position. Each state can contain separate connection groups for the two sides of the switch.
+3. **Connection group** — A set of connection points that are internally connected in a particular state.
 
 ![States](images/part-states.gif)
 
@@ -85,7 +84,7 @@ A connection group contains points that are internally connected in the selected
 1. Select the state you want to configure.
 2. Click **Add group** and open the new group's tab.
 3. Select a connection point in the preview or the **Points** tab.
-4. Click **Selected point to group** in the States tab.
+4. Click **Selected point to group** in the **States** tab.
 5. Repeat for each point that belongs to this connection.
 6. Add separate groups for other sets of connected points.
 
