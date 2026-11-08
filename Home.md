@@ -1,25 +1,22 @@
-# Welcome traveler!
+# Welcome, traveler!
 
-Are you tired of browsing, searching internet (including AI) for your dream wiring scheme for you electric guitar? Do you want to fast prototype you own scheme but you do not want to solder/resolder everything? Do you just want to put parts together without needed knowledge of electronic circuits? Are you confused or scared looking at electronic circuits? You are not willing to pay suckers that wil "try" to design scheme for you? Or you need to register in some kind of web page to get schemes? Or schemes look strange? 
+Are you tired of searching the web or asking AI for the perfect wiring diagram for your electric guitar? Do you want to quickly prototype your own wiring without having to solder and resolder everything? Would you like to put parts together without needing a background in electronics or struggling with confusing circuit diagrams? Are you tired of paying for custom wiring diagrams or signing up for websites just to access them?
 
-If there is yes for some mentioned questions, I have good news for you!
+If you answered yes to any of these questions, I have good news for you!
 
 <p align="center" width="100%">
     <img width="33%" src="https://raw.githubusercontent.com/wiki/meshosk/gwire/images/simpsons-homer.gif"> 
 </p>
 
-# What is GWire
+# What is Gwire?
 
-In simple terms, is __totally free app and database__ of wiring schemes for electric guitars and basses. You can fast prototype scheme and do basic check of signal routing.
+In simple terms, Gwire is a __completely free app and database__ of wiring diagrams for electric guitars and basses. You can quickly prototype a wiring diagram and perform a basic signal routing check.
 
-App consists of two parts: 
+The project consists of two parts:
 
-- __The GWire app__ - the scheme and part editor. It can save, load schemes and export them to PDF.
-- __The GWire repo__ - is online archive for parts and schemes.
+- __The Gwire app__ — an editor for wiring diagrams and parts. It lets you save and load wiring diagrams and export them to PDF.
+- __The Gwire repository__ — an online library of parts and wiring diagrams.
 
-# The GWire goal
-Reason of this app is to conserve wiring diagrams for all guitar/bass players all over the world for the future. I will try to add as much schemes and parts as I could and maintain it under GPL v3.0.
+# The goal of Gwire
 
-
-
-
+The goal of this project is to preserve wiring diagrams for guitarists and bassists around the world, now and in the future. I will try to add as many wiring diagrams and parts as I can and maintain the project under GPL v3.0.
